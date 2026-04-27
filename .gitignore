@@ -1,0 +1,62 @@
+# Flutter/Dart build outputs
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+
+# Android build
+**/android/.gradle/
+**/android/local.properties
+**/android/.kotlin/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle/
+
+# iOS
+**/ios/.symlinks/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Pods/
+
+# macOS
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Flutter/ephemeral/
+
+# Dart/Pub
+.dart_tool/
+.packages
+pubspec.lock
+*.iml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Exceptions (keep these tracked)
+!**/android/app/src/
+!**/android/app/build.gradle.kts
+!**/android/build.gradle.kts
+!**/android/settings.gradle.kts
+!**/android/gradle.properties
+!**/android/app/src/main/AndroidManifest.xml
+!**/android/app/src/main/res/
+!**/android/app/src/main/kotlin/
